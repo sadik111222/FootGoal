@@ -3,7 +3,7 @@ import React from 'react';
 const Link = ({route}) => {
     return (
 
-        <li><a href={route.path}></a>{route.name}</li>
+        <li className='cursor-pointer'><a href={route.path}></a>{route.name}</li>
         
     );
 };

@@ -18,11 +18,11 @@ const NavBar = () => {
     const links = navData.map(route => <Link key={route.id} route = {route}></Link>)
 
     return (
-        <nav className='flex justify-between items-center md:mx-8 m-3'>
+        <nav className='flex justify-between items-center md:mx-8  pt-8'>
 
-            <h1 className='md:text-4xl text-2xl font-bold'>FootGoal</h1>
+            <h1 className='md:text-5xl text-3xl font-bold'>FootGoal</h1>
 
-            <ul className='md:flex hidden gap-8'>
+            <ul className='md:flex hidden gap-8 text-xl'>
 
                 {
                     links
@@ -42,7 +42,7 @@ const NavBar = () => {
             </ul>
 
             <span className='flex gap-4'>
-                <button>Enroll Now</button>
+                <button className='font-bold text-2xl shadow-lg py-3 px-7 cursor-pointer rounded-2xl bg-gradient-to-br from-[#ff5f6d] via-[#ffc371] to-[#8e44ad]'>Enroll Now</button>
                 <span className='mr-3' onClick={() => setOpen(!open) }>
                     {
                         open ? 

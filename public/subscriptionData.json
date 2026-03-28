@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Basic Plan ",
+    "duration": "3 Months Plan",
+    "price": "$100",
+    "description": "Perfect for beginners who want to start football training.",
+    "features": [
+      "3 training sessions per week",
+      "Basic fitness training",
+      "Access to academy ground",
+      "Monthly performance report",
+      "Group coaching sessions"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Medium Plan",
+    "duration": "1 Year Plan",
+    "price": "$500",
+    "description": "Best for serious players aiming to improve skills and performance.",
+    "features": [
+      "5 training sessions per week",
+      "Advanced skill development",
+      "Professional coaching",
+      "Match practice every week",
+      "Fitness & diet guidance",
+      "Quarterly performance analysis"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Premium Plan",
+    "duration": "3 Years Plan",
+    "price": "$1000",
+    "description": "Complete professional development program for future footballers.",
+    "features": [
+      "Daily training sessions",
+      "Elite coaching staff",
+      "Tournament participation",
+      "Personal fitness trainer",
+      "Injury management support",
+      "Career guidance & trials",
+      "Full performance tracking system"
+    ]
+  }
+]
